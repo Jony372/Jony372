@@ -15,13 +15,9 @@ I have experience working on academic, personal, and service projects, and I'm e
 ## 📥 Recent activity
 <!--RECENT_ACTIVITY:start-->
 1. ⬆️ Pushed undefined commit(s) to [Jony372/sweet_home](https://github.com/Jony372/sweet_home)<br>
-2. ⬆️ Pushed undefined commit(s) to [Jony372/sweet_home](https://github.com/Jony372/sweet_home)<br>
-3. ⬆️ Pushed undefined commit(s) to [Jony372/sweet_home](https://github.com/Jony372/sweet_home)<br>
-4. ⬆️ Pushed undefined commit(s) to [Jony372/sweet_home](https://github.com/Jony372/sweet_home)<br>
-5. ⬆️ Pushed undefined commit(s) to [Jony372/sweet_home](https://github.com/Jony372/sweet_home)<br>
 <!--RECENT_ACTIVITY:end-->
 <!--RECENT_ACTIVITY:last_update-->
-Last Updated: Tuesday, December 1st, 2026, 12:42:15 AM
+Last Updated: Wednesday, December 2nd, 2026, 9:49:52 AM
 <!--RECENT_ACTIVITY:last_update_end-->
 
 ## 🛠️ Tech Stack & Tools
