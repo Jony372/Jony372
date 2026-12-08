@@ -16,7 +16,7 @@ I have experience working on academic, personal, and service projects, and I'm e
 <!--RECENT_ACTIVITY:start-->
 <!--RECENT_ACTIVITY:end-->
 <!--RECENT_ACTIVITY:last_update-->
-Last Updated: Tuesday, December 8th, 2026, 12:59:43 AM
+Last Updated: Tuesday, December 8th, 2026, 10:51:20 PM
 <!--RECENT_ACTIVITY:last_update_end-->
 
 ## 🛠️ Tech Stack & Tools
